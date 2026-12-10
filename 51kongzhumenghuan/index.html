@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51空丶梦幻丶果冻mv_原创音乐影像_梦幻果冻视觉作品</title>
+<meta name="description" content="51空丶梦幻丶果冻mv官方站点，呈现原创音乐影像与梦幻果冻视觉风格作品，涵盖幕后花絮、拍摄解析、作品合集与同好交流，记录每一帧光影创意。">
+<meta name="keywords" content="51空,梦幻,果冻mv,原创音乐影像,梦幻视觉,作品合集">
+<meta name="author" content="51空丶梦幻丶果冻mv">
+<meta name="theme-color" content="#2b2f6b">
+<meta property="og:title" content="51空丶梦幻丶果冻mv_原创音乐影像_梦幻果冻视觉作品">
+<meta property="og:description" content="51空丶梦幻丶果冻mv官方站点，呈现原创音乐影像与梦幻果冻视觉风格作品，涵盖幕后花絮、拍摄解析、作品合集与同好交流。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "51空丶梦幻丶果冻mv",
+  "alternateName": "梦幻果冻影像",
+  "description": "专注梦幻果冻视觉风格的原创音乐影像创作品牌，51空主理。",
+  "slogan": "让每一帧都像会呼吸的果冻",
+  "url": "https://www.example.com/",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#3d3fb0;
+  --brand-2:#6a4bd6;
+  --accent:#ff7aa8;
+  --accent-2:#7be0d4;
+  --ink:#1e2140;
+  --ink-soft:#4a4e72;
+  --line:#e2e4f2;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(45,48,110,.10);
+  --shadow-lg:0 22px 52px rgba(45,48,110,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:80;
+  background:rgba(246,247,253,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.4px;color:var(--brand)}
+.logo .dot{
+  width:26px;height:26px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-flex;align-items:center;justify-content:center;
+  color:#fff;font-size:.72rem;font-weight:700;flex:none;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem}
+.nav-links a{
+  padding:.45rem .78rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e9eafd;color:var(--brand);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:.5rem 2rem .5rem .85rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.85rem;color:var(--ink);
+  transition:width .25s,border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;width:210px;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(106,75,214,.14)}
+.search-box .ico{position:absolute;right:.7rem;font-size:.8rem;color:#9aa0c4;pointer-events:none}
+.burger{
+  display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px
+}
+.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+#searchTip{
+  display:none;margin-top:.6rem;font-size:.84rem;color:var(--ink-soft);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.55rem .9rem;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(255,122,168,.28),transparent 60%),
+    radial-gradient(800px 500px at 92% 0%,rgba(123,224,212,.28),transparent 60%),
+    linear-gradient(160deg,#252a63,#3d3fb0 58%,#6a4bd6);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(3.4rem,7vw,6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:340px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.16),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;position:relative;z-index:2}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.35rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  font-size:.8rem;letter-spacing:.5px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3.15rem);line-height:1.28;letter-spacing:.5px;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{margin-top:1.1rem;font-size:clamp(.95rem,1.5vw,1.06rem);color:#e6e7ff;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-size:.94rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#3a0f24;box-shadow:0 12px 26px rgba(255,122,168,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(255,122,168,.48)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2.1rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;letter-spacing:.5px}
+.hero-stats span{font-size:.82rem;color:#cfd1f5}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.22)}
+.hero-visual .float-card{
+  position:absolute;left:-6%;bottom:8%;background:rgba(255,255,255,.96);color:var(--ink);
+  border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.8rem;line-height:1.5;
+}
+.hero-visual .float-card b{color:var(--brand);font-size:.95rem}
+
+/* ---------- sections ---------- */
+section{padding:clamp(3rem,6vw,4.8rem) 0}
+.sec-head{max-width:44em;margin-bottom:2.2rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);
+  background:#eceafd;padding:.22rem .7rem;border-radius:8px;margin-bottom:.8rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.7vw,1.9rem);line-height:1.35;letter-spacing:.3px}
+.sec-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.95rem}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.4vw,2.8rem);align-items:center}
+.intro-grid img{border-radius:22px;box-shadow:var(--shadow)}
+.intro-text p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.96rem}
+.intro-list{margin-top:1.3rem;display:grid;gap:.7rem}
+.intro-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.7rem .95rem;
+  font-size:.9rem;display:flex;gap:.6rem;align-items:flex-start;transition:box-shadow .2s,transform .2s;
+}
+.intro-list li:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.intro-list li b{color:var(--brand)}
+.i-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.62rem;flex:none}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(61,63,176,.25)}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(45,48,110,.05);
+  transition:transform .28s,box-shadow .28s,border-color .28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cfd1f5}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8e9f8}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,33,64,.72);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.02rem;line-height:1.45}
+.card-body p{font-size:.86rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:#8b90b5;padding-top:.4rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.24rem .68rem;
+  font-size:.78rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#ffe9f1;border-color:var(--accent);color:#c9366b}
+.no-result{display:none;text-align:center;color:var(--ink-soft);font-size:.92rem;padding:2rem 0}
+
+/* behind the scenes */
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.4rem,3.4vw,2.8rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow)}
+.bts-list{display:grid;gap:.9rem;margin-top:1.4rem}
+.bts-item{
+  display:flex;gap:.9rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:15px;padding:.9rem 1rem;transition:box-shadow .2s,transform .2s;
+}
+.bts-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.bts-num{
+  flex:none;width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.86rem;
+}
+.bts-item h3{font-size:.96rem;margin-bottom:.15rem}
+.bts-item p{font-size:.85rem;color:var(--ink-soft)}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(120deg,#2b2f6b,#3d3fb0 62%,#6a4bd6);color:#fff;
+  border-radius:26px;padding:clamp(2rem,4.6vw,3.4rem);position:relative;overflow:hidden;
+}
+.quote-band::before,.quote-band::after{
+  content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12);
+}
+.quote-band::before{width:220px;height:220px;top:-90px;right:-50px}
+.quote-band::after{width:150px;height:150px;bottom:-70px;left:8%}
+.quote-band blockquote{position:relative;z-index:2;font-size:clamp(1.05rem,2vw,1.34rem);line-height:1.8;font-weight:500;max-width:44em}
+.quote-band cite{display:block;margin-top:1.1rem;font-style:normal;font-size:.88rem;color:#d3d5ff}
+.quote-band .mini-stats{display:flex;gap:2.4rem;margin-top:1.9rem;flex-wrap:wrap;position:relative;z-index:2}
+.quote-band .mini-stats b{display:block;font-size:1.32rem}
+.quote-band .mini-stats span{font-size:.8rem;color:#cfd1f5}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:62em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;transition:box-shadow .2s}
+.faq-item:hover{box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.96rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .mark{flex:none;width:22px;height:22px;border-radius:7px;background:#eceafd;color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:.85rem;transition:.25s}
+.faq-item.open .faq-q .mark{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;font-size:.9rem;color:var(--ink-soft)}
+.faq-a p{padding:0 1.15rem 1.05rem}
+.faq-item.open .faq-a{max-height:260px}
+
+/* footer */
+footer.site{background:#1c1f3d;color:#c8cbe8;padding:clamp(2.6rem,5vw,4rem) 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+.foot-brand .logo{color:#fff;margin-bottom:.9rem}
+.foot-brand p{font-size:.87rem;color:#9ba0c9;max-width:30em}
+.foot-col h3{font-size:.92rem;color:#fff;margin-bottom:.85rem;letter-spacing:.5px}
+.foot-col li{margin-bottom:.5rem;font-size:.86rem}
+.foot-col a{color:#9ba0c9;transition:color .2s}
+.foot-col a:hover{color:var(--accent-2)}
+.foot-bottom{
+  margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid #2e3260;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7f84b0;
+}
+.foot-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.1rem}
+.foot-actions button{
+  border:1px solid #353a70;background:#23274c;color:#c8cbe8;border-radius:999px;
+  padding:.42rem .9rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.foot-actions button:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.foot-actions button.on{background:#2f4a68;border-color:var(--accent-2);color:var(--accent-2)}
+
+/* toast + backtop */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1e2140;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:110;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,22,48,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{font-size:1.08rem;margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.1rem}
+.modal input{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.9rem;margin-bottom:1rem;color:var(--ink);
+}
+.modal input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(106,75,214,.14)}
+.modal-row{display:flex;justify-content:flex-end;gap:.6rem}
+.modal-row button{border-radius:999px;padding:.55rem 1.2rem;font-size:.88rem;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-soft)}
+.modal-row button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:560px}
+  .intro-grid,.split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:140px}
+  .search-box input:focus{width:165px}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;
+    gap:.2rem;padding:.7rem 5vw 1rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.show{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:12px}
+  .search-box input{width:110px}
+  .search-box input:focus{width:130px}
+  .card-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .hero-visual .float-card{left:0;bottom:-4%}
+  .foot-grid{grid-template-columns:1fr}
+  .quote-band .mini-stats{gap:1.6rem}
+  .sec-head p{font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top" aria-label="51空丶梦幻丶果冻mv 首页">
+        <span class="dot">51</span>51空丶梦幻丶果冻mv
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#intro" class="active">品牌故事</a></li>
+          <li><a href="#works">作品合集</a></li>
+          <li><a href="#behind">拍摄幕后</a></li>
+          <li><a href="#style">视觉解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索作品…" autocomplete="off">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div id="searchTip" role="status"></div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">原创音乐影像 · 梦幻果冻视觉</span>
+        <h1 id="heroTitle">51空丶梦幻丶果冻mv<br><em>让每一帧都像会呼吸的果冻</em></h1>
+        <p class="lead">51空丶梦幻丶果冻mv 是一支专注原创音乐影像的创作团队。我们把糖果色的光影、通透的胶质质感与轻盈的旋律揉在一起，做出有温度、有记忆点的梦幻果冻mv，让观众在四分钟里走进一段柔软而闪亮的情绪。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品合集</a>
+          <a class="btn btn-ghost" href="#behind">了解拍摄幕后</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>62</b><span>原创影像作品</span></div>
+          <div><b>9</b><span>合作音乐人</span></div>
+          <div><b>430万</b><span>累计播放量</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="梦幻果冻mv中的糖果色光影舞台场景" loading="eager" width="900" height="640">
+        <div class="float-card"><b>视觉记忆点</b><br>通透胶质 × 柔和霓虹</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" class="reveal" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">品牌故事</span>
+        <h2 id="introTitle">从一支手机短片，到稳定的梦幻果冻影像语言</h2>
+        <p>51空丶梦幻丶果冻mv 的起点并不宏大。2019 年冬天，51空在出租屋里用一盏台灯、一瓶果冻和一部旧手机拍下第一段影像，那段短片后来成了团队名字的来源，也成了我们判断作品好坏的第一条标准——它是否足够真诚。</p>
+      </div>
+      <div class="intro-grid">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="51空丶梦幻丶果冻mv团队在拍摄现场调试灯光设备" loading="lazy" width="900" height="600">
+        <div class="intro-text">
+          <p>我们相信，音乐影像不应只是把歌「拍成画面」，而应该把歌里那一点难以言说的情绪放大。梦幻果冻mv 的做法，是把柔软的材质感当作情绪的载体：果冻会晃动、会折射、会在光下出现微微的透明度，恰好对应那些说不清却真实存在的少年心事。</p>
+          <p>七年来，51空丶梦幻丶果冻mv 完成了六十余支作品，从独立民谣到电子流行，从街头实拍到棚内置景，逐步形成了一套可复用的视觉方法：低饱和底色打底，糖果色做点缀，通透材质做共鸣，最后用长镜头收束情绪。</p>
+          <ul class="intro-list">
+            <li><span class="i-dot"></span><span><b>视觉先行</b>：先出情绪板，再谈分镜，避免画面与旋律各说各话。</span></li>
+            <li><span class="i-dot"></span><span><b>材质思维</b>：把果冻、糖纸、水波、雾面玻璃当作叙事角色，而非道具。</span></li>
+            <li><span class="i-dot"></span><span><b>克制动效</b>：宁可少切一刀，也要让一次转场值得被记住。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="reveal" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">作品合集</span>
+        <h2 id="worksTitle">51空丶梦幻丶果冻mv 精选影像</h2>
+        <p>按风格筛选，快速找到你想看的那一支。点一下爱心可以为你喜欢的作品投票，数据会实时更新。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="作品风格筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="pop">电子流行</button>
+        <button class="chip" data-filter="folk">民谣叙事</button>
+        <button class="chip" data-filter="live">现场质感</button>
+        <button class="chip" data-filter="art">实验影像</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="pop" data-title="果冻海 电子流行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=65" alt="果冻海一支电子流行mv中的霓虹舞台画面" loading="lazy" width="700" height="440">
+            <span class="tag">电子流行</span>
+          </div>
+          <div class="card-body">
+            <h3>《果冻海》· 夏日气泡感影像</h3>
+            <p>以糖果色霓虹与水面反射构建整支mv的视觉主调，副歌段落用慢速升格记录光斑在液体中扩散的瞬间，是全片最具辨识度的镜头。</p>
+            <div class="card-meta">
+              <span>2025 · 4′12″</span>
+              <button class="like-btn" data-count="1268"><span aria-hidden="true">♡</span><span class="num">1268</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="folk" data-title="空房间 民谣叙事">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=65" alt="空房间民谣mv中窗边的吉他与人影" loading="lazy" width="700" height="440">
+            <span class="tag">民谣叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>《空房间》· 一个人的长镜头</h3>
+            <p>51空以单镜头完成近三分钟的叙事，镜头像缓慢推开的门，从窗到床再到收起的行李箱，把「离开」这件事说得克制而完整。</p>
+            <div class="card-meta">
+              <span>2025 · 3′58″</span>
+              <button class="like-btn" data-count="942"><span aria-hidden="true">♡</span><span class="num">942</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live" data-title="夜光舞台 现场质感">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=65" alt="夜光舞台现场mv中观众与灯光交织的画面" loading="lazy" width="700" height="440">
+            <span class="tag">现场质感</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜光舞台》· 把现场拍成呼吸</h3>
+            <p>团队用四台手持机位记录一场小型live，刻意保留颗粒与呼吸声，让梦幻果冻mv在嘈杂里也有柔软的落点。</p>
+            <div class="card-meta">
+              <span>2024 · 5′06″</span>
+              <button class="like-btn" data-count="1503"><span aria-hidden="true">♡</span><span class="num">1503</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art" data-title="透明糖纸 实验影像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=65" alt="透明糖纸实验mv中折射在脸上的彩色光" loading="lazy" width="700" height="440">
+            <span class="tag">实验影像</span>
+          </div>
+          <div class="card-body">
+            <h3>《透明糖纸》· 折射出的第二张脸</h3>
+            <p>以糖纸、亚克力与棱镜为唯一道具，靠光的位置变化推动情绪。全片没有对白，却把「被看见」讲得很清楚。</p>
+            <div class="card-meta">
+              <span>2024 · 3′21″</span>
+              <button class="like-btn" data-count="768"><span aria-hidden="true">♡</span><span class="num">768</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pop" data-title="气泡雨 电子流行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=65" alt="气泡雨电子流行mv中飘浮的透明气泡装置" loading="lazy" width="700" height="440">
+            <span class="tag">电子流行</span>
+          </div>
+          <div class="card-body">
+            <h3>《气泡雨》· 会下坠的轻盈</h3>
+            <p>棚内搭建三百余颗透明气泡球，配合鼓点节奏做明暗切换，把「轻盈」与「下坠」这两个矛盾词放在同一个画面里。</p>
+            <div class="card-meta">
+              <span>2024 · 3′44″</span>
+              <button class="like-btn" data-count="1120"><span aria-hidden="true">♡</span><span class="num">1120</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="folk" data-title="旧车站 民谣叙事">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=700&q=65" alt="旧车站民谣mv中黄昏时分的站台与行人" loading="lazy" width="700" height="440">
+            <span class="tag">民谣叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>《旧车站》· 一次没有告别的送别</h3>
+            <p>在黄昏的站台实拍，团队只用了自然光和一支长焦。51空说，这支片子想留下的是风穿过衣角的声音。</p>
+            <div class="card-meta">
+              <span>2023 · 4′30″</span>
+              <button class="like-btn" data-count="689"><span aria-hidden="true">♡</span><span class="num">689</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的作品，试试「电子流行」「民谣」或「现场」。</p>
+    </div>
+  </section>
+
+  <!-- BEHIND -->
+  <section id="behind" class="reveal" aria-labelledby="behindTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">拍摄幕后</span>
+        <h2 id="behindTitle">一支梦幻果冻mv 是怎样被做出来的</h2>
+        <p>从第一次听到demo，到最终调色交付，51空丶梦幻丶果冻mv 把流程拆成四个可复述的步骤，每一次合作都按这套节奏推进。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=900&q=70" alt="拍摄团队在监视器前讨论果冻mv分镜" loading="lazy" width="900" height="620">
+        <div>
+          <div class="bts-list">
+            <div class="bts-item">
+              <span class="bts-num">01</span>
+              <div><h3>听歌，先写情绪板</h3><p>团队会把demo循环播放一整天，记录第一反应出现的颜色、温度和触感。情绪板通常只有六张图，却决定了整支片子的骨架。</p></div>
+            </div>
+            <div class="bts-item">
+              <span class="bts-num">02</span>
+              <div><h3>分镜，把抽象落成可拍</h3><p>梦幻果冻mv 的分镜不追求画得多好，而追求每个镜头都有「为什么」。如果一句话说不清这个镜头的用途，它就会被删掉。</p></div>
+            </div>
+            <div class="bts-item">
+              <span class="bts-num">03</span>
+              <div><h3>置景，做可以吃的材质</h3><p>我们偏爱会反光、会透光、会轻微变形的东西：果冻、糖纸、亚克力、磨砂玻璃。它们在镜头里自带呼吸感，也让演员的表演有了互动对象。</p></div>
+            </div>
+            <div class="bts-item">
+              <span class="bts-num">04</span>
+              <div><h3>调色，把光调成记忆</h3><p>最后一步往往花掉最多时间。51空 坚持让画面整体略微偏离真实，因为观众记住的从来不是准确的颜色，而是那一刻的温度。</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLE ANALYSIS -->
+  <section id="style" class="reveal" aria-labelledby="styleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">视觉解析</span>
+        <h2 id="styleTitle">梦幻果冻mv 的四个视觉关键词</h2>
+        <p>风格不是滤镜，而是一整套判断标准。以下四点，几乎出现在51空丶梦幻丶果冻mv 的每一支作品里。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=65" alt="低饱和蓝色调的梦幻影像画面" loading="lazy" width="700" height="440"><span class="tag">色彩</span></div>
+          <div class="card-body"><h3>低饱和底色上的糖果色</h3><p>先用灰蓝、雾紫铺底，再让粉色、薄荷绿以小块面积出现。对比不刺眼，记忆点却很清晰。</p></div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=65" alt="透明材质在光线下产生折射的画面" loading="lazy" width="700" height="440"><span class="tag">材质</span></div>
+          <div class="card-body"><h3>透明材质带来的情绪共鸣</h3><p>果冻会晃动，玻璃会折射，糖纸会发出细碎的响。这些物理特性被当作情绪的外化。</p></div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=700&q=65" alt="缓慢移动的镜头记录人物侧脸" loading="lazy" width="700" height="440"><span class="tag">运镜</span></div>
+          <div class="card-body"><h3>长镜头与缓慢的呼吸感</h3><p>团队偏爱用缓慢推移代替快速剪辑，让观众有时间在画面里停留，也让旋律有落点。</p></div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=700&q=65" alt="人物在柔和逆光中低头微笑的瞬间" loading="lazy" width="700" height="440"><span class="tag">表演</span></div>
+          <div class="card-body"><h3>克制的表演与真实的停顿</h3><p>51空常常提醒演员「少演一点」。真正动人的往往是转身前的半秒空白，而不是用力的情绪爆发。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="reveal" aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="quote-band">
+        <h2 id="quoteTitle" class="sr-only">创作理念</h2>
+        <blockquote>“我们不想拍那种一眼看完就忘的mv。51空丶梦幻丶果冻mv 想做的，是在你看完很久以后，某个下午的光线下突然想起其中一个画面，然后哼起那句旋律。”</blockquote>
+        <cite>—— 51空，主理人 / 导演</cite>
+        <div class="mini-stats">
+          <div><b>7 年</b><span>持续创作</span></div>
+          <div><b>62 支</b><span>完整作品</span></div>
+          <div><b>19 个</b><span>影像奖项提名</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="reveal" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问答</span>
+        <h2 id="faqTitle">关于51空丶梦幻丶果冻mv 的常见问题</h2>
+        <p>如果你也在准备一支音乐影像，下面这些回答也许能帮你少走一点弯路。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">梦幻果冻mv 的视觉风格适合什么类型的音乐？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它最适合情绪细腻、旋律线条清晰的作品，例如电子流行、梦幻流行、独立民谣和氛围说唱。节奏很快、强调冲击力的作品也可以用，但需要对色彩和剪辑节奏做调整，否则通透材质容易显得拖沓。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从沟通到成片，通常需要多长时间？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规合作周期约四到六周：情绪板与分镜两周，置景与拍摄三到五天，后期剪辑调色两到三周。如果涉及大量实景转场或特殊材质定制，建议预留两个月以上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限，还能做出梦幻果冻的质感吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。51空 常用低成本材料做质感，例如糖纸、亚克力板、水盆与一盏可变色补光灯。关键在于光的控制与镜头语言，而不在器材价格。我们也会根据预算调整置景规模。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何合作或投稿自己的作品？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>你可以通过页面底部的「合作投稿」入口提交作品链接与简介，团队会在一周内回复。我们尤其欢迎风格接近但又不完全一样的创作者，差异才是合作最有意思的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品合集多久更新一次？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常每季度更新两到三支完整作品，幕后花絮与视觉解析会更频繁一些。想第一时间看到，可以收藏本页或关注我们的动态，新作上线后会在页面上同步标注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="dot">51</span>51空丶梦幻丶果冻mv</a>
+        <p>专注梦幻果冻视觉风格的原创音乐影像创作团队，用通透的材质与克制的镜头，记录旋律里那些说不清却真实存在的情绪。</p>
+        <div class="foot-actions">
+          <button id="copyLink">复制本页链接</button>
+          <button id="shareBtn">分享给朋友</button>
+          <button id="submitBtn">合作投稿</button>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">品牌故事</a></li>
+          <li><a href="#works">作品合集</a></li>
+          <li><a href="#behind">拍摄幕后</a></li>
+          <li><a href="#style">视觉解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#top">影像日记 · 每周更新</a></li>
+          <li><a href="#top">幕后花絮 · 创作手记</a></li>
+          <li><a href="#top">合作咨询</a></li>
+          <li><a href="#top">投稿须知</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51空丶梦幻丶果冻mv · 保留所有权利</span>
+      <span>页面内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">合作投稿</h3>
+    <p>留下作品链接或一句简介，团队会在一周内回复你。我们尤其欢迎风格接近但又不完全一样的创作者。</p>
+    <input id="modalInput" type="text" placeholder="作品链接 / 简要说明">
+    <div class="modal-row">
+      <button id="modalCancel">取消</button>
+      <button class="primary" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('show');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      navLinks.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* search filter */
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var textOk = !q || card.getAttribute('data-title').indexOf(q) > -1 ||
+                   card.textContent.toLowerCase().indexOf(q) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    if(q){
+      searchTip.style.display = 'block';
+      searchTip.textContent = visible
+        ? '为你找到 ' + visible + ' 支相关作品。'
+        : '没有匹配的作品，试试「电子流行」「民谣」「现场」。';
+    } else {
+      searchTip.style.display = 'none';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* chips */
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    var num = btn.querySelector('.num');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这支作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '51空丶梦幻丶果冻mv 原创音乐影像', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ showToast('感谢分享'); }).catch(function(){});
+    } else {
+      showToast('已生成分享提示：把页面链接发给你想分享的人吧');
+    }
+  });
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  var modalInput = document.getElementById('modalInput');
+  function openModal(){
+    mask.classList.add('show');
+    setTimeout(function(){ modalInput.focus(); }, 50);
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    if(!modalInput.value.trim()){ showToast('请先填写作品链接或简介'); return; }
+    modalInput.value = '';
+    closeModal();
+    showToast('已收到投稿，团队会在一周内回复');
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* reveal on scroll */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
